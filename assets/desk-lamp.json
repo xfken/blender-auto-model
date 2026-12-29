@@ -1,0 +1,6 @@
+{"parts":[
+ {"name":"Base","type":"cylinder","radius":55,"depth":12,"at":[0,0,6],"bevel":2,"color":"313B52"},
+ {"name":"Spine","type":"box","size":[10,12,152],"at":[0,30,88],"bevel":2,"color":"E3C89A"},
+ {"name":"Shade","type":"extrude","outline":[[-38,-20],[38,-20],[32,15],[-32,15]],"depth":70,"at":[0,0,169],"rotate":[90,0,0],"bevel":3,"color":"313B52"},
+ {"name":"Diffuser","type":"box","size":[65,59,3],"at":[0,0,148],"bevel":1,"color":"FFF2CB"}
+]}
